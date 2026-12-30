@@ -1,0 +1,27 @@
+title: Yakuza C2 Documentation
+description: Technical documentation for the Yakuza C2 project by DavoodSec.
+lang: en-US
+url: "https://davoodya.github.io"
+baseurl: "/C2-YakuzaDesign"
+author: "Davood Yahay (DavoodSec)"
+repository: "davoodya/C2-YakuzaDesign"
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
+  - theme.css
+  - vendor
